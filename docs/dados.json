@@ -1,0 +1,100 @@
+{
+    "dados": {
+        "estatisticas_descritivas": {
+            "preco_unitario": {
+                "media": 646.38,
+                "mediana": 285.04,
+                "desvio_padrao": 967.97,
+                "coeficiente_variacao": 149.75
+            },
+            "valor_total": {
+                "media": 1071.06,
+                "mediana": 508.15,
+                "desvio_padrao": 1833.92,
+                "coeficiente_variacao": 171.22
+            }
+        },
+        "outliers": {
+            "preco_unitario": {
+                "quantidade": 13206,
+                "percentual": 13.21
+            },
+            "valor_total": {
+                "quantidade": 9536,
+                "percentual": 9.54
+            }
+        },
+        "nulos": {
+            "cidade": {
+                "quantidade": 600,
+                "percentual": 0.6
+            },
+            "forma_pagamento": {
+                "quantidade": 401,
+                "percentual": 0.4
+            },
+            "desconto": {
+                "quantidade": 303,
+                "percentual": 0.3
+            }
+        },
+        "duplicados": {
+            "quantidade": 120,
+            "percentual": 0.12
+        },
+        "principais_indicadores": {
+            "faturamento_total": 117991511.94,
+            "faturamento_liquido": 107105757.42,
+            "top_produto": {
+                "Notebook": 12371007.97,
+                "Smartphone": 11830056.59,
+                "Smart TV": 8631273.46,
+                "Geladeira": 6764879.25,
+                "Sofá": 4865882.38
+            },
+            "top_canal_vendas": {
+                "Site": 30111637.99,
+                "Aplicativo": 29111882.45,
+                "Marketplace": 24178033.23,
+                "Loja Física": 23704203.75
+            },
+            "top_estado": {
+                "SP": 17156657.96,
+                "RJ": 11716176.59,
+                "MG": 10069562.86,
+                "RS": 9481458.97,
+                "PR": 9348312.93
+            }
+        },
+        "comportamento_temporal": {
+            "faturamento_por_ano": {
+                "2025": 40331153.81,
+                "2026": 66774603.61
+            },
+            "meses_por_ano": {
+                "2025": {
+                    "3_melhores_meses": {
+                        "2025-10": 3510127.07,
+                        "2025-03": 3494126.95,
+                        "2025-08": 3442665.96
+                    },
+                    "2_piores_meses": {
+                        "2025-02": 3108913.74,
+                        "2025-06": 3244415.12
+                    }
+                },
+                "2026": {
+                    "3_melhores_meses": {
+                        "2026-11": 7933051.5,
+                        "2026-12": 7472072.92,
+                        "2026-05": 6205410.47
+                    },
+                    "2_piores_meses": {
+                        "2026-02": 4368766.2,
+                        "2026-07": 4887926.31
+                    }
+                }
+            }
+        }
+    }
+}

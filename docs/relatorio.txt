@@ -1,0 +1,17 @@
+RESUMO EXECUTIVO E QUALIDADE DOS DADOS
+• Faturamento total de 117.991.511,94. Base com 0,12% de duplicados (120 registros) e falhas pontuais em cidade (0,60%), forma de pagamento (0,40%) e desconto (0,30%).
+• Higienizar registros duplicados e preencher dados faltantes para garantir integridade em relatórios fiscais.
+
+ESTATÍSTICAS E OUTLIERS
+• Alta dispersão nos preços (CV 149,75%) e valores totais (CV 171,22%). Outliers representam 13,21% dos preços unitários e 9,54% dos valores totais.
+• Segmentar análises por faixa de preço para evitar distorções na média e identificar perfis de clientes premium.
+
+PRINCIPAIS INDICADORES E COMPORTAMENTO TEMPORAL
+• Notebook e Smartphone lideram vendas. Site e Aplicativo concentram o maior volume. SP é o estado com maior receita.
+• Crescimento expressivo em 2026 (66.774.603,61) comparado a 2025 (40.331.153,81). Novembro e Dezembro de 2026 foram os meses de pico.
+• Focar investimentos em marketing digital nos canais de maior conversão e reforçar logística em SP e RJ.
+
+DECISÕES RECOMENDADAS (AÇÃO IMEDIATA)
+• Auditar registros duplicados para eliminar redundâncias operacionais e inconsistências financeiras.
+• Priorizar campanhas de vendas para Notebooks e Smartphones nos canais digitais durante os meses de baixa performance.
+• Implementar política de precificação diferenciada para os 13,21% de outliers de preço unitário visando maximizar margem.
