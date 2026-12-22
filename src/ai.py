@@ -28,8 +28,9 @@ def generate_ai_report():
             "Configure GEMINI_API_KEY (ou GOOGLE_API_KEY) no arquivo .env do projeto."
         )
 
-    prompt = f"""
-Sua tarefa é atuar como um consultor executivo de dados e gerar um RELATÓRIO DE LEITURA RÁPIDA (máximo de 30 segundos de leitura) em TEXTO PLANO a partir do JSON abaixo.
+    dados_json = json.dumps(input_data, ensure_ascii=False, indent=2)
+
+    system_instruction = """Sua tarefa é atuar como um consultor executivo de dados e gerar um RELATÓRIO DE LEITURA RÁPIDA (máximo de 30 segundos de leitura) em TEXTO PLANO a partir do JSON fornecido.
 
 PÚBLICO-ALVO: Um gestor ocupado que precisa bater o olho, entender o cenário e tomar decisões imediatamente.
 
@@ -39,9 +40,6 @@ REGRAS OBRIGATÓRIAS:
 3. Use somente valores exatos disponíveis no JSON. Não invente números; quando uma seção não tiver dados, informe objetivamente em 1 linha.
 4. Contextualize quantidades com percentual quando disponível, arredondando para 2 casas decimais e preservando formatação legível.
 5. Seja direto e objetivo, priorizando os achados que mais impactam decisão financeira, qualidade de dados e operação.
-
-DADOS RECEBIDOS PARA ANÁLISE:
-{input_data}
 
 ESTRUTURA DO RELATÓRIO:
 
@@ -60,8 +58,13 @@ ESTRUTURA DO RELATÓRIO:
 4. DECISÕES RECOMENDADAS (AÇÃO IMEDIATA)
 • Ação 1: [Verbo no infinitivo + o que fazer + resultado esperado]
 • Ação 2: [Verbo no infinitivo + o que fazer + resultado esperado]
-• Ação 3: [Verbo no infinitivo + o que fazer + resultado esperado]
-"""
+• Ação 3: [Verbo no infinitivo + o que fazer + resultado esperado]"""
+
+    prompt = f"""Gere o relatório executivo com base nos dados abaixo.
+
+<dados_json>
+{dados_json}
+</dados_json>"""
 
     # Define timeout de 30s e apenas 1 tentativa por modelo para pular rápido em caso de erro 503
 
@@ -85,7 +88,10 @@ ESTRUTURA DO RELATÓRIO:
                 model=model_name,
                 contents=prompt,
                 # Temperatura baixa (0.2) mantém os números fiéis ao JSON
-                config=types.GenerateContentConfig(temperature=0.2),
+                config=types.GenerateContentConfig(
+                    system_instruction=system_instruction,
+                    temperature=0.2,
+                ),
             )
             print(f"Sucesso com o modelo: {model_name}")
             break
