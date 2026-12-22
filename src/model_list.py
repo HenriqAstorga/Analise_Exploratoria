@@ -23,7 +23,7 @@ def list_models():
     # Ignora modelos Gemma e Gemini 2
     
     # porque falham ou não são adequados para gerar relatórios executivos em texto
-    ignored_terms = ("gemma","image","banana","lyria","embedding","deep-research","antigravity","gemini-2")
+    ignored_terms = ("gemma","image","banana","lyria","embedding","deep-research","antigravity","gemini-2","gemini-omni")
 
     models: list= []
     for model in client.models.list():

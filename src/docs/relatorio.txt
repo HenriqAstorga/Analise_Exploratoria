@@ -1,17 +1,16 @@
-RESUMO EXECUTIVO E QUALIDADE DOS DADOS
-• Faturamento total de 117.991.511,94. Base com 0,12% de duplicados (120 registros) e falhas pontuais em cidade (0,60%), forma de pagamento (0,40%) e desconto (0,30%).
-• Higienizar registros duplicados e preencher dados faltantes para garantir integridade em relatórios fiscais.
+1. RESUMO EXECUTIVO E QUALIDADE DOS DADOS
+• A base apresenta alta integridade com apenas 120 duplicatas (0,12%), 600 nulos em cidade (0,60%) e 401 em forma de pagamento (0,40%). O faturamento total é de R$ 356.204.150,39 com faturamento líquido de R$ 311.353.435,29.
+• Remover os 120 registros duplicados e preencher os campos nulos de cidade e pagamento para garantir a precisão das análises regionais e financeiras.
 
-ESTATÍSTICAS E OUTLIERS
-• Alta dispersão nos preços (CV 149,75%) e valores totais (CV 171,22%). Outliers representam 13,21% dos preços unitários e 9,54% dos valores totais.
-• Segmentar análises por faixa de preço para evitar distorções na média e identificar perfis de clientes premium.
+2. ESTATÍSTICAS E OUTLIERS
+• Existe alta dispersão nos dados, com valor total médio de R$ 3.113,53 superando a mediana de R$ 1.216,73 (CV de 181,69%). Identificamos 11,70% de outliers no valor total (11.700 itens).
+• Utilizar a mediana como métrica principal para planejamento orçamentário e segmentar a base por faixas de valor para mitigar o impacto dos outliers.
 
-PRINCIPAIS INDICADORES E COMPORTAMENTO TEMPORAL
-• Notebook e Smartphone lideram vendas. Site e Aplicativo concentram o maior volume. SP é o estado com maior receita.
-• Crescimento expressivo em 2026 (66.774.603,61) comparado a 2025 (40.331.153,81). Novembro e Dezembro de 2026 foram os meses de pico.
-• Focar investimentos em marketing digital nos canais de maior conversão e reforçar logística em SP e RJ.
+3. PRINCIPAIS INDICADORES E COMPORTAMENTO TEMPORAL
+• Notebook (R$ 40.657.957,20) e Smartphone (R$ 38.174.357,20) lideram as vendas, com o Site (R$ 83.867.715,31) como principal canal e SP (R$ 47.338.013,69) como estado de maior receita. O ano de 2026 foi o pico de faturamento com R$ 216.220.553,09.
+• Focar investimentos de marketing no Site e Aplicativo, priorizando o estoque de Notebooks e Smartphones para atender a demanda concentrada em SP e RJ.
 
-DECISÕES RECOMENDADAS (AÇÃO IMEDIATA)
-• Auditar registros duplicados para eliminar redundâncias operacionais e inconsistências financeiras.
-• Priorizar campanhas de vendas para Notebooks e Smartphones nos canais digitais durante os meses de baixa performance.
-• Implementar política de precificação diferenciada para os 13,21% de outliers de preço unitário visando maximizar margem.
+4. DECISÕES RECOMENDADAS (AÇÃO IMEDIATA)
+• Ação 1: Higienizar a base de dados eliminando duplicatas e tratando nulos para assegurar a confiabilidade dos relatórios gerenciais.
+• Ação 2: Direcionar campanhas de marketing para o Site e Aplicativo visando maximizar o retorno sobre o canal de maior volume de vendas.
+• Ação 3: Ajustar o planejamento de estoque para os produtos líderes Notebook e Smartphone para evitar rupturas nos meses de alta demanda.

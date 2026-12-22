@@ -11,7 +11,7 @@ from redmail import gmail
 
 # Define o diretório raiz do módulo para localizar .env e relatorio.txt independente de onde o script for executado
 PROJECT_DIR = Path(__file__).resolve().parent
-DOCS_DIR = PROJECT_DIR.parent / "docs"
+DOCS_DIR = PROJECT_DIR / "docs"
 EMAIL_PATTERN = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 
@@ -62,7 +62,7 @@ def send_email(
     #Lê o relatorio.txt gerado pela IA e envia por e-mail em formato texto e HTML.
     _configure_gmail()
 
-    # Usa a pasta docs na raiz como padrão para alinhar com o local onde ai.py salva o relatorio.txt
+    # Usa a pasta src/docs como padrão para alinhar com o local onde ai.py salva o relatorio.txt
     path = Path(report_path) if report_path else (DOCS_DIR / "relatorio.txt")
     if not path.is_file():
         raise FileNotFoundError(
@@ -70,11 +70,18 @@ def send_email(
             "Gere o relatório antes de enviar o e-mail."
         )
 
-    report = path.read_text(encoding="utf-8").strip() # Carrega o relatório gerado por IA
-    target_email = input("Digite o e-mail do destinatário: ").strip() #Permite o usuário informar o e-mail do destinatário
+    report = path.read_text(encoding="utf-8").strip()  # Carrega o relatório gerado por IA
+    
+    target_email = (
+        recipient.strip()
+        if recipient
+        else input("Digite o e-mail do destinatário: ").strip()
+    )
 
-    if not EMAIL_PATTERN.match(target_email):
-        target_email = input("E-mail inválido, digite o email do destinatário novamente: ").strip()
+    while not EMAIL_PATTERN.match(target_email):
+        target_email = input(
+            "E-mail inválido, digite o e-mail do destinatário novamente: "
+        ).strip()
 
     hello = greeting()
     text_body = (

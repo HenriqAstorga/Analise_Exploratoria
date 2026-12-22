@@ -7,8 +7,8 @@ import pandas as pd
 
 
 PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR.parent / "data"
-DOCS_DIR = PROJECT_DIR.parent / "docs"
+DATA_DIR = PROJECT_DIR / "data"
+DOCS_DIR = PROJECT_DIR / "docs"
 df = pd.read_csv(DATA_DIR / "data.csv", sep=";")
 
 

@@ -2,26 +2,26 @@
     "dados": {
         "estatisticas_descritivas": {
             "preco_unitario": {
-                "media": 646.38,
-                "mediana": 285.04,
-                "desvio_padrao": 967.97,
-                "coeficiente_variacao": 149.75
+                "media": 647.25,
+                "mediana": 282.11,
+                "desvio_padrao": 992.61,
+                "coeficiente_variacao": 153.36
             },
             "valor_total": {
-                "media": 1071.06,
-                "mediana": 508.15,
-                "desvio_padrao": 1833.92,
-                "coeficiente_variacao": 171.22
+                "media": 3113.53,
+                "mediana": 1216.73,
+                "desvio_padrao": 5656.91,
+                "coeficiente_variacao": 181.69
             }
         },
         "outliers": {
             "preco_unitario": {
-                "quantidade": 13206,
-                "percentual": 13.21
+                "quantidade": 13056,
+                "percentual": 13.06
             },
             "valor_total": {
-                "quantidade": 9536,
-                "percentual": 9.54
+                "quantidade": 11700,
+                "percentual": 11.7
             }
         },
         "nulos": {
@@ -32,10 +32,6 @@
             "forma_pagamento": {
                 "quantidade": 401,
                 "percentual": 0.4
-            },
-            "desconto": {
-                "quantidade": 303,
-                "percentual": 0.3
             }
         },
         "duplicados": {
@@ -43,55 +39,77 @@
             "percentual": 0.12
         },
         "principais_indicadores": {
-            "faturamento_total": 117991511.94,
-            "faturamento_liquido": 107105757.42,
+            "faturamento_total": 356204150.39,
+            "faturamento_liquido": 311353435.29,
             "top_produto": {
-                "Notebook": 12371007.97,
-                "Smartphone": 11830056.59,
-                "Smart TV": 8631273.46,
-                "Geladeira": 6764879.25,
-                "Sofá": 4865882.38
+                "Notebook": 40657957.2,
+                "Smartphone": 38174357.2,
+                "Smart TV": 28503691.75,
+                "Geladeira": 21188500.08,
+                "Sofá": 15160446.8
             },
             "top_canal_vendas": {
-                "Site": 30111637.99,
-                "Aplicativo": 29111882.45,
-                "Marketplace": 24178033.23,
-                "Loja Física": 23704203.75
+                "Site": 83867715.31,
+                "Aplicativo": 82980826.48,
+                "Marketplace": 72630551.23,
+                "Loja Física": 71874342.27
             },
             "top_estado": {
-                "SP": 17156657.96,
-                "RJ": 11716176.59,
-                "MG": 10069562.86,
-                "RS": 9481458.97,
-                "PR": 9348312.93
+                "SP": 47338013.69,
+                "RJ": 34813588.71,
+                "MG": 31131063.84,
+                "RS": 30402254.27,
+                "PR": 28998382.01
             }
         },
         "comportamento_temporal": {
             "faturamento_por_ano": {
-                "2025": 40331153.81,
-                "2026": 66774603.61
+                "2024": 3156568.12,
+                "2025": 81672048.67,
+                "2026": 216220553.09,
+                "2027": 10304265.41
             },
             "meses_por_ano": {
-                "2025": {
+                "2024": {
                     "3_melhores_meses": {
-                        "2025-10": 3510127.07,
-                        "2025-03": 3494126.95,
-                        "2025-08": 3442665.96
+                        "2024-12": 2374872.95,
+                        "2024-11": 781695.17
                     },
                     "2_piores_meses": {
-                        "2025-02": 3108913.74,
-                        "2025-06": 3244415.12
+                        "2024-11": 781695.17,
+                        "2024-12": 2374872.95
+                    }
+                },
+                "2025": {
+                    "3_melhores_meses": {
+                        "2025-12": 10805107.33,
+                        "2025-11": 7881568.5,
+                        "2025-08": 7158224.19
+                    },
+                    "2_piores_meses": {
+                        "2025-01": 4173482.1,
+                        "2025-02": 5104136.99
                     }
                 },
                 "2026": {
                     "3_melhores_meses": {
-                        "2026-11": 7933051.5,
-                        "2026-12": 7472072.92,
-                        "2026-05": 6205410.47
+                        "2026-10": 24959572.91,
+                        "2026-11": 20629795.7,
+                        "2026-09": 19764044.22
                     },
                     "2_piores_meses": {
-                        "2026-02": 4368766.2,
-                        "2026-07": 4887926.31
+                        "2026-02": 13702860.9,
+                        "2026-01": 13976217.55
+                    }
+                },
+                "2027": {
+                    "3_melhores_meses": {
+                        "2027-01": 9813006.49,
+                        "2027-02": 491258.92
+                    },
+                    "2_piores_meses": {
+                        "2027-02": 491258.92,
+                        "2027-01": 9813006.49
                     }
                 }
             }
